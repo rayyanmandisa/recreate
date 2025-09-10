@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recreate Landing Page</title>
+  <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">MyLogo</div>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+    <div class="menu-toggle">&#9776;</div>
+  </nav>
+
+
+  <section class="hero">
+    <h1>Welcome</h1>
+    <h2>To our recreate landing page</h2>
+    <h5>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab facilis asperiores optio? Modi totam placeat optio officia consectetur ratione commodi unde, nesciunt enim at earum aspernatur vero sit dolore cupiditate?
+    </h5>
+    <button>Learn more</button>
+  </section>
+
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
